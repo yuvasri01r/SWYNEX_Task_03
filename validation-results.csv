@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,NORMAL,NORMAL,PASS,Normal input: expected=NORMAL; observed=NORMAL
+T02,Missing value,REJECTED_MISSING_VALUE,REJECTED_MISSING_VALUE,PASS,Missing value: expected=REJECTED_MISSING_VALUE; observed=REJECTED_MISSING_VALUE
+T03,Out-of-range value,REJECTED_OUT_OF_RANGE,REJECTED_OUT_OF_RANGE,PASS,Out-of-range value: expected=REJECTED_OUT_OF_RANGE; observed=REJECTED_OUT_OF_RANGE
